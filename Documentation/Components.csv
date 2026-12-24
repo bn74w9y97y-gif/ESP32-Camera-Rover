@@ -1,0 +1,19 @@
+﻿Unit,ID,Qty,Component,Notes
+Rover,R1,1,ESP32-U development board,"Classic ESP32, 38-pin WROOM-32U type. External RF socket."
+Rover,R2,1,Purple 38-pin carrier,Expansion shield with S / V / G rows. Verify the V jumper.
+Rover,R3,1,OV2640 camera + lens,Red 18-pin parallel module with its own clock. 3.3 V.
+Rover,R4,1,DRV8833 dual H-bridge,"Red 16-pin breakout marked STBY, VM and three NC pins."
+Rover,R5,1,Mini breadboard,Black base for R4. Retain the clearance for the side tabs.
+Rover,M1 / M2,2,N20 geared DC motors,"3–6 V, 3 mm D-shaft. About 104 RPM in the build notes."
+Rover,R6,1,Adafruit PowerBoost 1000C,Micro-USB charger with a boosted 5 V output.
+Rover,B1,1,HMP 18650 battery pack,"3.7 V, 1800 mAh, 6.66 Wh. Protection and ratings unverified."
+Rover,S1,1,Three-terminal slide switch,Use common and one throw on PowerBoost EN / GND.
+Rover,A1,1 set,2.4 GHz external antenna,"Hinged antenna, matching coax pigtail, bulkhead nut and washer."
+Rover,W1,1 set,Rover wiring and charging,"Two-pin JST-PH lead, jumpers, motor leads and Micro-USB cable."
+Rover,F1,As needed,Mounting and insulation,"Straps, padding, mounting tape, joint insulation and skid glue."
+Handheld,H1,1,ESP32-U development board,Second classic ESP32. Each board uses its own GPIO numbers.
+Handheld,H2,1,2.8-inch SPI TFT module,"ILI9341, 320 × 240 landscape. Touch and card slot idle."
+Handheld,H3,1,Two-axis analog joystick,"VRx and VRy, powered at 3.3 V. Push switch unused."
+Handheld,A2,1 set,2.4 GHz antenna for H1,Use the RF socket on a U module. Exact antenna style unconfirmed.
+Handheld,W2,1 set,Remote wiring and USB,"Jumpers, prototyping base as fitted, USB data / power cable."
+Handheld,P1,1,Mac USB or USB power bank,One source at a time. No separate remote charger in this setup.

@@ -1,0 +1,73 @@
+﻿Unit,Module / reference,Pin or connection,Connect to,Notes / status
+Rover,B1 pack,Pack +,R6 JST + / BAT,Check polarity by meter. Do not trust color.
+Rover,B1 pack,Pack minus,R6 JST minus / GND,Only with confirmed protection and ratings.
+Rover,R6 PowerBoost,Micro-USB,5 V USB charging supply,Charge input only. EN does not isolate the cell.
+Rover,R6 PowerBoost,5V / 5Vo,R2 fixed 5V input shared with R1 5V and R4 VM,Use a parallel split and a single regulated board feed.
+Rover,R6 PowerBoost,G / GND,"R2 GND, R1 GND, R4 power GND and S1 throw",Common rover return. Use separate load returns to supply.
+Rover,R6 PowerBoost,EN,S1 common,Usually center. Verify continuity unpowered.
+Rover,S1 slide switch,One outer contact,R6 GND,Closed to EN is OFF. Open is ON.
+Rover,S1 slide switch,Other outer contact,open,Insulate separately.
+Rover,R6 PowerBoost,USB,No external wire,5 V input when the charging cable is attached.
+Rover,R6 PowerBoost,BAT,No external wire,Internally tied to JST +. Leave this breakout pad unused.
+Rover,R6 PowerBoost,VS,No external wire,Load-sharing supply. Not the boosted motor feed.
+Rover,R6 PowerBoost,LBO,No external wire,Low battery output.
+Rover,R6 PowerBoost,USB-A pads,No external wire,Connector omitted. Use 5Vo and GND for the two loads.
+Rover,R1 ESP32,RF socket,A1 pigtail and 2.4 GHz antenna,No GPIO.
+Rover,R2 carrier,Female headers,R1 matching 38 pins,Align 5V and GND with labels before seating.
+Rover,R2 carrier,JUMP / V,3V3 for camera and STBY if using red rail,Check voltage first. Use fixed rails where possible.
+Rover,R3 OV2640,GND (lens row 1),R1 GND,Build wiring
+Rover,R3 OV2640,SCL (lens row 2),R1 GPIO 22,From sketch
+Rover,R3 OV2640,SDA (lens row 3),R1 GPIO 21,From sketch
+Rover,R3 OV2640,D0 (lens row 4),R1 GPIO 36 / SVP,From sketch
+Rover,R3 OV2640,D2 (lens row 5),R1 GPIO 34,From sketch
+Rover,R3 OV2640,D4 (lens row 6),R1 GPIO 32,From sketch
+Rover,R3 OV2640,D6 (lens row 7),R1 GPIO 25,From sketch
+Rover,R3 OV2640,DCLK (lens row 8),R1 GPIO 27,PCLK in code
+Rover,R3 OV2640,PWDN (lens row 9),R1 GND,Held low
+Rover,R3 OV2640,3.3 (edge row 1),R1 3V3,Build wiring
+Rover,R3 OV2640,VSYNC (edge row 2),R1 GPIO 14,From sketch
+Rover,R3 OV2640,HREF (edge row 3),R1 GPIO 13,From sketch
+Rover,R3 OV2640,RST (edge row 4),R1 3V3,Held high
+Rover,R3 OV2640,D1 (edge row 5),R1 GPIO 39 / SVN,From sketch
+Rover,R3 OV2640,D3 (edge row 6),R1 GPIO 35,From sketch
+Rover,R3 OV2640,D5 (edge row 7),R1 GPIO 33,From sketch
+Rover,R3 OV2640,D7 (edge row 8),R1 GPIO 26,From sketch
+Rover,R3 OV2640,NC (edge row 9),open,No XCLK on this header
+Rover,R4 DRV8833,NC (back left 1),open,Numbers count down the printed back.
+Rover,R4 DRV8833,AIN2 (back left 2),R1 GPIO 17,Numbers count down the printed back.
+Rover,R4 DRV8833,AIN1 (back left 3),R1 GPIO 16,Numbers count down the printed back.
+Rover,R4 DRV8833,STBY (back left 4),R1 3V3,Numbers count down the printed back.
+Rover,R4 DRV8833,BIN1 (back left 5),R1 GPIO 18,Numbers count down the printed back.
+Rover,R4 DRV8833,BIN2 (back left 6),R1 GPIO 19,Numbers count down the printed back.
+Rover,R4 DRV8833,NC (back left 7),open,Numbers count down the printed back.
+Rover,R4 DRV8833,GND (back left 8),R1 GND,Numbers count down the printed back.
+Rover,R4 DRV8833,VM (back right 1),R6 boosted 5V,Numbers count down the printed back.
+Rover,R4 DRV8833,NC (back right 2),open,Numbers count down the printed back.
+Rover,R4 DRV8833,GND (back right 3),R6 GND,Numbers count down the printed back.
+Rover,R4 DRV8833,AO1 (back right 4),M1 lead 1,Left wheel viewed from rear. Lead numbers do not identify colors.
+Rover,R4 DRV8833,AO2 (back right 5),M1 lead 2,Left wheel viewed from rear. Lead numbers do not identify colors.
+Rover,R4 DRV8833,BO2 (back right 6),M2 lead 2,Right wheel viewed from rear. Lead numbers do not identify colors.
+Rover,R4 DRV8833,BO1 (back right 7),M2 lead 1,Right wheel viewed from rear. Lead numbers do not identify colors.
+Rover,R4 DRV8833,GND (back right 8),No additional wire,Numbers count down the printed back.
+Handheld,H1 ESP32,USB,Mac USB or power bank,Independent handheld
+Handheld,H1 ESP32,RF socket,A2 matching antenna,Independent handheld
+Handheld,H2 ILI9341,T_IRQ,Unused by final code,
+Handheld,H2 ILI9341,T_DO,Unused by final code,
+Handheld,H2 ILI9341,T_DIN,Unused by final code,
+Handheld,H2 ILI9341,T_CS,Unused by final code,
+Handheld,H2 ILI9341,T_CLK,Unused by final code,
+Handheld,H2 ILI9341,SDO / MISO,Unused by final code,
+Handheld,H2 ILI9341,LED,H1 3V3,Backlight on matching current-limited module only.
+Handheld,H2 ILI9341,SCK,H1 GPIO 18,
+Handheld,H2 ILI9341,SDI / MOSI,H1 GPIO 23,
+Handheld,H2 ILI9341,DC,H1 GPIO 26,
+Handheld,H2 ILI9341,RESET,H1 GPIO 25,
+Handheld,H2 ILI9341,CS,H1 GPIO 14,
+Handheld,H2 ILI9341,GND,H1 GND,
+Handheld,H2 ILI9341,VCC,"H1 USB 5V rail ONLY if regulated TFT, J1 open",If J1 bridges regulator use 3V3 only. Verify exact board.
+Handheld,H3 joystick,VCC / +,H1 3V3,"Even for joystick marked +5V, use 3V3 for the analog pots."
+Handheld,H3 joystick,GND,H1 GND,
+Handheld,H3 joystick,VRx,H1 GPIO 34,
+Handheld,H3 joystick,VRy,H1 GPIO 35,
+Handheld,H3 joystick,SW,Unused by final code,Earlier test used 27. No button handler in final code.
+Handheld,H2 ILI9341,SD card header,open,No SD card functions.

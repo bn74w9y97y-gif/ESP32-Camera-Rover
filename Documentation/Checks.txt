@@ -1,0 +1,16 @@
+The nine printable STL files match the archived models.
+The two Arduino sketches differ from the saved versions only at the Wi-Fi
+configuration line. A local RoverSecrets.h supplies those values.
+
+Host-side control logic checks using simulated peripherals and test credentials
+
+PASS boot deflection blocked
+PASS neutral arming, acknowledgement, forward
+PASS reverse
+PASS right and left pivots
+PASS stale video flag disarms
+PASS link loss at 300 ms
+PASS differential mixer duty and direction bounds for 40,401 input pairs
+
+These checks do not cover an ESP32 board build, radio range or physical clearances.
+The 3D preview shows printed parts. Front skid placement is approximate.
